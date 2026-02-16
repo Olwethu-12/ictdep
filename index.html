@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Department of ICT | MUT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- First Navigation (White) -->
+<div class="top-strip">
+    <div class="container">
+        <div class="left">
+            <img src="https://i.postimg.cc/c1gdBPqN/mut-logo.png" alt="MUT Logo">
+            <span>Shape your future with ICT</span>
+        </div>
+        <div>
+            <a href="#">Alumni</a>
+            <a href="#">Library Services</a>
+            <a href="#">Staff Portal</a>
+            <a href="#">Student Portal</a>
+            <a href="#">Tenders</a>
+            <a href="#">Vacancies</a>
+        </div>
+    </div>
+</div>
+
+<!-- Second Navigation (Blue) -->
+<header class="header">
+    <div class="container nav-container">
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About MUT</a></li>
+                <li><a href="#">Faculties</a></li>
+                <li><a href="#">Students</a></li>
+                <li><a href="#">Fees and Funding</a></li>
+                <li><a href="#">Support Services</a></li>
+                <li><a href="#">Media & Events</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="welcome-box">
+        <h1>Welcome to the Department of Information and Communication Technology</h1>
+        <p>Empowering innovation through technology and excellence in education.</p>
+    </div>
+</section>
+
+<!-- Why Study ICT -->
+<section class="why-ict">
+    <div class="why-ict-container">
+        <div class="why-text">
+            <h2>Why Study ICT at MUT?</h2>
+            <p>Choosing the Department of Information and Communication Technology at Mangosuthu University of Technology provides access to industry-aligned programmes, experienced faculty, and practical learning opportunities. Develop in-demand technical skills and prepare for a successful digital career.</p>
+        </div>
+        <div class="why-image"></div>
+    </div>
+</section>
+
+<!-- Programmes Offered -->
+<section class="programmes-offered">
+    <div class="container programmes-container">
+        <div class="programmes-header">
+            <h2>Programmes Offered</h2>
+        </div>
+        <div class="courses-container">
+            <div class="course-card">
+                <h3>Diploma in Information Technology</h3>
+                <p>NQF Level: 6 | SAQA Credits: 360 | Duration: 3 Years</p>
+                <button class="read-more-btn" onclick="openModal('diploma')">Read More</button>
+            </div>
+
+            <div class="course-card">
+                <h3>Diploma in IT: Extended Curriculum</h3>
+                <p>NQF Level: 6 | SAQA Credits: 480 | Duration: 4 Years</p>
+                <button class="read-more-btn" onclick="openModal('ecp')">Read More</button>
+            </div>
+
+            <div class="course-card">
+                <h3>Advanced Diploma in ICT</h3>
+                <p>NQF Level: 7 | SAQA Credits: 120 | Duration: Full-time 1yr, Part-time 2yrs</p>
+                <button class="read-more-btn" onclick="openModal('adv')">Read More</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Modals -->
+<div id="diploma" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('diploma')">&times;</span>
+        <h3>Diploma in Information Technology</h3>
+        <p>HEQSF Qualification Type: 63 | SAQA Qualification ID: 96862 | CESM Code: 06</p>
+        <p>Rationale: Prepares students for entry-level software development or communication networks roles.</p>
+        <p>Admission: Grade 12 or entrance test; English 3, Maths/Math Literacy 3/5, 24 points in best six subjects.</p>
+        <p>Duration: 3 years full-time</p>
+    </div>
+</div>
+
+<div id="ecp" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('ecp')">&times;</span>
+        <h3>Diploma in IT: Extended Curriculum</h3>
+        <p>NQF Level: 6 | SAQA Credits: Minimum 480 | CESM Code: 06</p>
+        <p>Rationale: Prepares students just below mainstream cut-off; introductory year aligns to mainstream diploma from year 2.</p>
+        <p>Admission: English 3, Maths/Math Literacy 2/3, minimum 23 points in best six subjects.</p>
+        <p>Duration: 4 years full-time</p>
+    </div>
+</div>
+
+<div id="adv" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('adv')">&times;</span>
+        <h3>Advanced Diploma in ICT</h3>
+        <p>NQF Level: 7 | SAQA Credits: 120</p>
+        <p>Rationale: Advanced specialization, prepares for postgraduate study and employment in ICT Applications Development.</p>
+        <p>Admission: Diploma in ICT Level 6, Bachelor's in IT, or RPL evaluated qualification.</p>
+        <p>Duration: Full-time 1 year | Part-time 2 years</p>
+    </div>
+</div>
+
+<!-- Career Opportunities -->
+<section class="career-opportunities">
+    <div class="container career-container">
+        <div class="career-header"><h2>Career Opportunities</h2></div>
+        <div class="career-cards">
+            <div class="career-card"><h3>Software Development & Engineering</h3><p>Design and develop software applications.</p></div>
+            <div class="career-card"><h3>Network & Systems Administration</h3><p>Manage IT networks and systems.</p></div>
+            <div class="career-card"><h3>Cybersecurity & IT Security</h3><p>Protect organizations from cyber threats.</p></div>
+            <div class="career-card"><h3>Data Analytics & Business Intelligence</h3><p>Analyze data to create actionable insights.</p></div>
+            <div class="career-card"><h3>IT Project Management</h3><p>Lead IT projects ensuring timely delivery.</p></div>
+            <div class="career-card"><h3>Research & Innovation</h3><p>Engage in emerging tech research and innovation.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- Staff Section -->
+<section class="staff-section">
+    <div class="container">
+        <h2>Our Staff</h2>
+        <div class="staff-cards">
+            <div class="staff-card">
+                <img src="https://i.postimg.cc/6QjsH5g3/staff1.jpg" alt="Staff 1">
+                <h4>Dr. Anele Jingela</h4>
+                <p>Head of Department</p>
+            </div>
+            <div class="staff-card">
+                <img src="https://i.postimg.cc/6QjsH5g3/staff2.jpg" alt="Staff 2">
+                <h4>Ms. Kgotso Lerara</h4>
+                <p>Senior Lecturer</p>
+            </div>
+            <div class="staff-card">
+                <img src="https://i.postimg.cc/6QjsH5g3/staff3.jpg" alt="Staff 3">
+                <h4>Ms. Samkelo Madide</h4>
+                <p>Lecturer</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Bursaries & Partnerships -->
+<section class="bursaries">
+    <div class="container">
+        <h2>Bursaries</h2>
+        <a href="#">Apply for ICT Bursary</a>
+        <a href="#">External Bursary Info</a>
+    </div>
+</section>
+
+<section class="partnerships">
+    <div class="container">
+        <h2>Our Partnerships</h2>
+        <p>We partner with leading ICT companies to provide internships and industry exposure to our students.</p>
+    </div>
+</section>
+
+<!-- Upcoming Events Timeline -->
+<section class="events">
+    <div class="container">
+        <h2>Upcoming Events</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-date">15 Feb 2026</div>
+                <div class="timeline-content"><strong>ICT Open Day</strong> - Visit our labs and meet our lecturers.</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">10 Mar 2026</div>
+                <div class="timeline-content"><strong>Guest Lecture: AI in Industry</strong> - Industry insights for students.</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">05 Apr 2026</div>
+                <div class="timeline-content"><strong>Hackathon Showcase</strong> - Student innovation projects.</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Frequently Asked Questions -->
+<section class="faq-section">
+    <div class="container">
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq-item">
+            <button class="faq-question" data-question="What is the admission requirement for the Diploma in IT?">+ What is the admission requirement for the Diploma in IT?</button>
+            <div class="faq-answer">
+                <ul>
+                    <li>Grade 12 certificate</li>
+                    <li>English Level 3</li>
+                    <li>Maths or Math Literacy Level 3 or 5</li>
+                    <li>Minimum 24 points in best six subjects</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question" data-question="What is the duration of the Advanced Diploma in ICT?">+ What is the duration of the Advanced Diploma in ICT?</button>
+            <div class="faq-answer">
+                <p>Full-time: 1 year | Part-time: 2 years</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question" data-question="How do I apply for bursaries?">+ How do I apply for bursaries?</button>
+            <div class="faq-answer">
+                <p>Students can apply via the university bursary portal once accepted.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question" data-question="Is the Extended Curriculum Programme (ECP) for everyone?">+ Is the Extended Curriculum Programme (ECP) for everyone?</button>
+            <div class="faq-answer">
+                <p>No, it is for students just below the cut-off for mainstream admission.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question" data-question="Are there part-time study options?">+ Are there part-time study options?</button>
+            <div class="faq-answer">
+                <p>Yes, some programmes like the Advanced Diploma in ICT offer part-time options.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Consultation Booking Form -->
+<section class="consultation">
+    <div class="container">
+        <h2>Book a Consultation</h2>
+        <form id="consultForm">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" required>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" required>
+
+            <label for="program">Programme:</label>
+            <select id="program" required>
+                <option value="">--Select Programme--</option>
+                <option value="Diploma in IT">Diploma in IT</option>
+                <option value="Diploma in IT: Extended Curriculum">Diploma in IT: Extended Curriculum</option>
+                <option value="Advanced Diploma in ICT">Advanced Diploma in ICT</option>
+            </select>
+
+            <label for="date">Preferred Date:</label>
+            <input type="date" id="date" required>
+
+            <button type="submit">Book Consultation</button>
+        </form>
+    </div>
+</section>
+
+<!-- Chatbot -->
+<div class="chatbot" onclick="toggleChatbox()">Chat</div>
+<div class="chatbox" id="chatbox">
+    <div class="chatbox-header">
+        Chat Support
+        <span onclick="toggleChatbox()" style="cursor:pointer;">&times;</span>
+    </div>
+    <div class="chatbox-body">
+        <div id="chat-messages">
+            <p>Hello! How can we help you today?</p>
+        </div>
+        <input type="text" id="chat-input" placeholder="Type your question...">
+        <button id="chat-send-btn">Send</button>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <p>© 2026 Mangosuthu University of Technology | Department of ICT</p>
+    </div>
+</footer>
+
+<!-- Scripts -->
+<script>
+// =====================
+// Modal & FAQ
+// =====================
+function openModal(id) {
+    document.getElementById(id).style.display = 'block';
+}
+function closeModal(id) {
+    document.getElementById(id).style.display = 'none';
+}
+const faqButtons = document.querySelectorAll(".faq-question");
+faqButtons.forEach(button => {
+    button.addEventListener("click", () => {
+        const answer = button.nextElementSibling;
+        if (answer.style.display === "block") {
+            answer.style.display = "none";
+            button.textContent = "+ " + button.getAttribute("data-question");
+        } else {
+            answer.style.display = "block";
+            button.textContent = "- " + button.getAttribute("data-question");
+        }
+    });
+});
+window.onclick = function(event) {
+    const modals = document.querySelectorAll('.modal');
+    modals.forEach(modal => {
+        if (event.target == modal) {
+            modal.style.display = "none";
+        }
+    });
+}
+
+// =====================
+// Chatbot
+// =====================
+function toggleChatbox() {
+    const chatbox = document.getElementById('chatbox');
+    if(chatbox.style.display === "flex") {
+        chatbox.style.display = "none";
+    } else {
+        chatbox.style.display = "flex";
+        chatbox.style.flexDirection = "column";
+    }
+}
+document.getElementById('chat-send-btn').addEventListener('click', () => {
+    const input = document.getElementById('chat-input');
+    const message = input.value.trim();
+    if(message !== "") {
+        const chatMessages = document.getElementById('chat-messages');
+        const newMsg = document.createElement('p');
+        newMsg.textContent = "You: " + message;
+        chatMessages.appendChild(newMsg);
+        input.value = "";
+        chatMessages.scrollTop = chatMessages.scrollHeight;
+        const reply = document.createElement('p');
+        reply.textContent = "Support: Thank you for your message! We'll get back to you soon.";
+        chatMessages.appendChild(reply);
+        chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+});
+
+// =====================
+// Consultation Booking -> WhatsApp
+// =====================
+document.getElementById('consultForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const name = document.getElementById('name').value;
+    const email = document.getElementById('email').value;
+    const phone = document.getElementById('phone').value;
+    const program = document.getElementById('program').value;
+    const date = document.getElementById('date').value;
+    const waNumber = "0659945610"; // Replace with your WhatsApp number
+    const waMessage = `Hello! I would like to book a consultation.\n\nName: ${name}\nEmail: ${email}\nPhone: ${phone}\nProgramme: ${program}\nPreferred Date: ${date}`;
+    const url = `https://wa.me/${waNumber}?text=${encodeURIComponent(waMessage)}`;
+    window.open(url, "_blank");
+    this.reset();
+});
+</script>
+
+</body>
+</html>
+
+
+
+
+
